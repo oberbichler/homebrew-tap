@@ -61,10 +61,12 @@ to this repository.
 
 CI runs `brew test-bot` on macOS and Linux. Instead of `brew audit`, which
 rejects the explicit `version` line that cargo-dist always emits and asks for
-a `test do` block that cargo-dist does not write, formulas are checked with:
+a `test do` block that cargo-dist does not write, formulas are checked with
+(`Homebrew/SingleUseMethod` is skipped because it flags helper methods that
+cargo-dist generates):
 
 ```sh
-brew style --except-cops=FormulaAudit/Test oberbichler/tap
+brew style --except-cops=FormulaAudit/Test,Homebrew/SingleUseMethod oberbichler/tap
 brew readall --aliases oberbichler/tap
 ```
 

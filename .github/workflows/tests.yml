@@ -54,7 +54,10 @@ jobs:
       # every release. `brew style` still catches malformed Ruby and
       # `brew readall` catches a formula that does not load. The formulas carry
       # no `test do` block either, for the same reason, so that cop is skipped.
-      - run: brew style --except-cops=FormulaAudit/Test oberbichler/tap
+      # Homebrew/SingleUseMethod flags the helper methods cargo-dist generates
+      # (`target_triple`, `install_binary_aliases!`); the next release would
+      # overwrite any hand edit, so that cop is skipped as well.
+      - run: brew style --except-cops=FormulaAudit/Test,Homebrew/SingleUseMethod oberbichler/tap
       - run: brew readall --aliases oberbichler/tap
 
       - run: brew test-bot --only-formulae
