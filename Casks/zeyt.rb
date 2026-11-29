@@ -1,6 +1,6 @@
 cask "zeyt" do
-  version "1.8.0"
-  sha256 "46ad09ca9865d098e574211f8be30bf629b6221a3193952f6d646e356cad795c"
+  version "1.9.0"
+  sha256 "5ee5242d61d2e26c439c9d889579e1c416094145844146a5d7de6af3b995abe3"
 
   url "https://github.com/oberbichler/zeyt/releases/download/v#{version}/zeyt-#{version}.zip"
   name "zeyt"
