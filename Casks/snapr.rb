@@ -1,6 +1,6 @@
 cask "snapr" do
-  version "0.1.0"
-  sha256 "50d7c7ef07d57cc314838da7d9873ac358895349f26ab2f59175010b933a9011"
+  version "0.1.1"
+  sha256 "aa65db04e56711a4c79398d5c819d8f7ba2199b89a9887c30e36f8ae75f15009"
 
   url "https://github.com/oberbichler/snapr/releases/download/v#{version}/Snapr_#{version}_universal.dmg"
   name "Snapr"
