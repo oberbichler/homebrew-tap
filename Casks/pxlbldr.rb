@@ -1,6 +1,6 @@
 cask "pxlbldr" do
-  version "0.4.0"
-  sha256 "af07190385ef38454a9320c7e9500e016384d33faa1a925cc66d49f9d152a70c"
+  version "0.5.0"
+  sha256 "284a8c5b8481fd4c5ab09fb61d3cc25df51a51388b9306c1191e1908394372ce"
 
   url "https://github.com/oberbichler/pxlbldr/releases/download/v#{version}/pxlbldr_#{version}_universal.dmg"
   name "pxlbldr"
