@@ -1,6 +1,6 @@
 cask "drawionotator" do
-  version "0.2.0"
-  sha256 "62ab0cf0198502597048d97d71ceb2a4affe33a9f78662327c5e7d1725bdc305"
+  version "0.2.1"
+  sha256 "ce8e50ea1f44e0b6292538e362d879115d4a9e1afee02209f6c362baafe8940d"
 
   url "https://github.com/oberbichler/drawionotator/releases/download/v#{version}/drawionotator_#{version}_universal.dmg"
   name "drawionotator"
