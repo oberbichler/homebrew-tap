@@ -1,6 +1,6 @@
 cask "pdfnotator" do
-  version "0.9.0"
-  sha256 "5fc4d9408d6bb5373cedd7b19cd6dd5bfe073dccb8fdbc05b906c057781da6cc"
+  version "0.9.1"
+  sha256 "e7455ff8f4ece06bba9e0d029aaa60d4d48518f1e95cbc675295de900b82d7ef"
 
   url "https://github.com/oberbichler/pdfnotator/releases/download/v#{version}/PDFnotator_#{version}_universal.dmg"
   name "PDFnotator"
